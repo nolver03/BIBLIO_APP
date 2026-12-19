@@ -123,9 +123,9 @@ public class JFrameLogin extends JFrame {
         if (emp != null) {
             Sesion.setUsuarioActual(emp.getNombre());
 
-            // JOptionPane.showMessageDialog(this, "Bienvenido " + emp.getNombre() + " (" + emp.getNombrePuesto() + ")");
-            // new JFrameMenuPrincipal().setVisible(true);
-            // this.dispose();
+            JOptionPane.showMessageDialog(this, "Bienvenido " + emp.getNombre() + " (" + emp.getTipo_Usuario() + ")");
+            new JFrameMenuPrincipal().setVisible(true);
+            this.dispose();
         } else {
             JOptionPane.showMessageDialog(this, "Usuario o contraseña incorrectos.");
             lblMensaje.setText("Vuelva a intentarlo");

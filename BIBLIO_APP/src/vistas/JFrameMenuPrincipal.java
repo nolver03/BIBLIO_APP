@@ -36,27 +36,27 @@ public class JFrameMenuPrincipal extends JFrame {
 
         MensajePantalla.setFont(new Font("Segoe UI", 1, 18));
         MensajePantalla.setHorizontalAlignment(SwingConstants.CENTER);
-        MensajePantalla.setText("Tienda de Vehículos Shidalgra");
+        MensajePantalla.setText("Biblioteca - Menú Principal");
 
-        // btnClientes.setText("Clientes");
-        // btnClientes.addActionListener(new ActionListener() {
-        //     public void actionPerformed(ActionEvent evt) {
-        //         btnClientesActionPerformed(evt);
-        //     }
-        // });
+        btnClientes.setText("Estudiantes");
+        btnClientes.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent evt) {
+                // btnClientesActionPerformed(evt);
+            }
+        });
 
-        // btnProveedores.setText("Proveedores");
-        // btnProveedores.addActionListener(new ActionListener() {
-        //     public void actionPerformed(ActionEvent evt) {
-        //         btnProveedoresActionPerformed(evt);
-        //     }
-        // });
+        btnProveedores.setText("Docentes");
+        btnProveedores.addActionListener(new ActionListener() {
+            public void actionPerformed(ActionEvent evt) {
+                // btnProveedoresActionPerformed(evt);
+            }
+        });
 
-        btnVehiculos.setText("Vehículos");
+        btnVehiculos.setText("Libros");
 
         btnInventario.setText("Inventario");
 
-        btnVentas.setText("Ventas");
+        btnVentas.setText("Prestamos");
 
         btnCerrarSesion.setText("Cerrar sesión");
         btnCerrarSesion.addActionListener(new ActionListener() {
@@ -116,17 +116,17 @@ public class JFrameMenuPrincipal extends JFrame {
         }
     }
 
-    // private void btnClientesActionPerformed(ActionEvent evt) {
+    private void btnClientesActionPerformed(ActionEvent evt) {
 
-    //     new JFrameClientes().setVisible(true);
-    //     this.dispose();
-    // }
+        // new JFrameLibros().setVisible(true);
+        this.dispose();
+    }
 
-    // private void btnProveedoresActionPerformed(ActionEvent evt) {
+    private void btnProveedoresActionPerformed(ActionEvent evt) {
 
-    //     new JFrameProveedores().setVisible(true);
-    //     this.dispose();
-    // }
+        // new JFrameInventario().setVisible(true);
+        this.dispose();
+    }
 
     public static void main(String args[]) {
         EventQueue.invokeLater(new Runnable() {
